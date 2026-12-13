@@ -1,0 +1,6 @@
+<AastraIPPhoneTextMenu>
+  <Title>BACKROOMS / NIGHT SHIFT</Title>
+  <MenuItem><Prompt>Listen to hold music</Prompt><URI>music.xml</URI></MenuItem>
+  <MenuItem><Prompt>Lost and found</Prompt><URI>lost.xml</URI></MenuItem>
+  <MenuItem><Prompt>Page the archivist</Prompt><URI>page.xml</URI></MenuItem>
+</AastraIPPhoneTextMenu>

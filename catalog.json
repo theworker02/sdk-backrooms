@@ -1,0 +1,1118 @@
+[
+  {
+    "room": "Objects with screens",
+    "name": "Fossil Wrist PDA SDK",
+    "evidence": "Archive 2005",
+    "story": "Palm OS on a wrist. The listing describes watch-face samples and a customized emulator.",
+    "level": "Model",
+    "plan": "Draw a new face in 160 × 160 pixels and measure how many digits stay readable.",
+    "links": [
+      "https://archive.org/details/PDASDK",
+      "https://www.palminfocenter.com/news/8375/end-of-the-line-for-the-fossil-wrist-pda/"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "Timex Data Link USB WristApp SDK",
+    "evidence": "Archive 2003",
+    "story": "A watch with assembly-language apps and a PC configuration interface.",
+    "level": "Model",
+    "plan": "Step through a custom counter with button events. Keep USB transfer outside the demo.",
+    "links": [
+      "https://archive.org/details/timex-datalink-usb-wristapp-sdk",
+      "https://assets.timex.com/developer/developer_downloads/Getting_Started.pdf"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "Sony Ericsson CAR-100 · SDK sample",
+    "evidence": "Archive 2003",
+    "story": "A phone keypad drove a miniature Bluetooth car. This record is the sample alone.",
+    "level": "Built",
+    "plan": "Replay the seven documented keys on a text grid. The turning model is invented.",
+    "links": [
+      "https://archive.org/details/bluetooth-car",
+      "https://www.geekzone.co.nz/content.asp?contentid=1741"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "C-Pen SDK 1.11",
+    "evidence": "Archive 2001",
+    "story": "A pen scanner with a separate Unicode support package.",
+    "level": "Model",
+    "plan": "Feed simulated strokes into a text buffer and test accented characters across chunks.",
+    "links": [
+      "https://archive.org/details/cpen-sdk-1-11-unicode"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "Aastra IP Phone XML API",
+    "evidence": "Archive 2005",
+    "story": "Applications sent menus to office telephones. A second guide survives from 2006.",
+    "level": "Built",
+    "plan": "Preview TextMenu documents as a desk-phone display without contacting any menu destination.",
+    "links": [
+      "https://archive.org/details/aastra_pa-001004-00-00-xml-api-guide",
+      "https://archive.org/details/aastra_pa-001004-00-02-xml-development-guide"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "Casio fx-9860GII add-on SDK",
+    "evidence": "Archive 2007",
+    "story": "A graphing calculator add-on environment for C, C++ and assembly.",
+    "level": "Model",
+    "plan": "Plot an integer sine table to a monochrome grid. Check rounding near the axes.",
+    "links": [
+      "https://archive.org/details/fx9860g-sdk"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "Casio Caleid SDK",
+    "evidence": "Archive 1997",
+    "story": "A Japanese organizer development kit with a simulator.",
+    "level": "Model",
+    "plan": "Test truncation of a bilingual address-book entry on a narrow screen.",
+    "links": [
+      "https://archive.org/details/caladdin"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "TI Avigo 10 freeware SDK",
+    "evidence": "Archive 2003",
+    "story": "A community kit separate from the commercial Avocet tools.",
+    "level": "Study",
+    "plan": "Locate a public event-loop example before translating a memo application.",
+    "links": [
+      "https://archive.org/details/avigosdk"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "Hitachi NPD-10JWL SDK",
+    "evidence": "Archive 2002",
+    "story": "A Japanese network PDA with a sibling NPD-20JWL kit.",
+    "level": "Study",
+    "plan": "Compare the two device manuals before assuming applications are portable.",
+    "links": [
+      "https://archive.org/details/NPD-10JWL_SDK",
+      "https://archive.org/details/NPD-20JWL_SDK"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "Sigmarion III CE 4.10 SDK",
+    "evidence": "Archive 2003",
+    "story": "A device-specific Windows CE target for embedded Visual C++.",
+    "level": "Model",
+    "plan": "Make a keyboard-only appointment editor for a wide handheld screen.",
+    "links": [
+      "https://archive.org/details/sig3-ce41-sdk"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "TomTom Navigator SDK 3",
+    "evidence": "Archive 2004",
+    "story": "A navigation SDK preserved as a manual.",
+    "level": "Study",
+    "plan": "Extract a documented command and compare its inputs against synthetic addresses.",
+    "links": [
+      "https://archive.org/details/ttnavsdk3_manual_3.0_193"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "OpenTV SDK 3.2",
+    "evidence": "Archive 2008",
+    "story": "The surviving disc covers GNU toolchain sources for interactive TV.",
+    "level": "Study",
+    "plan": "Inventory compiler targets. The disc alone cannot demonstrate a set-top runtime.",
+    "links": [
+      "https://archive.org/details/optv_sdk32_gnu_cd"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "NUON SDK Release 2",
+    "evidence": "Archive 2001",
+    "story": "A development environment for the NUON console platform.",
+    "level": "Study",
+    "plan": "Find a public input specification before attempting a controller event viewer.",
+    "links": [
+      "https://archive.org/details/nuon-sdk-2"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "WonderWitch SDK update",
+    "evidence": "Archive 2002",
+    "story": "A handheld development update accompanied by a bitmap utility.",
+    "level": "Study",
+    "plan": "Identify the bitmap layout before writing a viewer for original test tiles.",
+    "links": [
+      "https://archive.org/details/wonderwitch-wwupdate-20020713"
+    ]
+  },
+  {
+    "room": "Objects with screens",
+    "name": "Gemei A330 SDK",
+    "evidence": "Archive 2010",
+    "story": "A 2010 handheld kit with sparse item notes.",
+    "level": "Study",
+    "plan": "Seek a public display specification before committing to a framebuffer model.",
+    "links": [
+      "https://archive.org/details/gemei-a330-sdk-20101106"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Nokia 9110 Communicator SDK",
+    "evidence": "Archive 2000",
+    "story": "GEOS applications for a folding keyboard phone.",
+    "level": "Model",
+    "plan": "Reflow a single mail draft between a preview and an editor.",
+    "links": [
+      "https://archive.org/details/NOKIA9110SDK0006260948",
+      "https://archive.org/details/nokia-9110sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Nokia 9210 SDK 1.0",
+    "evidence": "Archive 2001",
+    "story": "The Communicator moved to Symbian. A beta disc survives too.",
+    "level": "Study",
+    "plan": "Compare the retail and beta documentation for changes to view activation.",
+    "links": [
+      "https://archive.org/details/Nokia_9210_SDK_for_the_Symbian_Platform_Version_1.0",
+      "https://archive.org/details/Nokia_9210_SDK_for_the_Symbian_Platform_BETA_VERSION_0.2"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Psion EPOC32 R5 C++ SDK",
+    "evidence": "Archive 2002",
+    "story": "A handheld C++ environment from the EPOC family.",
+    "level": "Model",
+    "plan": "Demonstrate switching between two document views while preserving selection.",
+    "links": [
+      "https://archive.org/details/epoc32-cpp-sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Qualcomm BREW 1.1",
+    "evidence": "Archive 2001",
+    "story": "A mobile runtime kit with resource editors and device simulators.",
+    "level": "Model",
+    "plan": "Drive a synthetic app through launch, interruption and resume. Verify event names separately.",
+    "links": [
+      "https://archive.org/details/brew_1.1_sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Ericsson WAP IDE SDK 2.1",
+    "evidence": "Archive 2000",
+    "story": "A development environment for early mobile browsing.",
+    "level": "Port",
+    "plan": "Parse one WML deck and follow internal card links without a gateway.",
+    "links": [
+      "https://archive.org/details/ericsson-wap-ide-sdk-2.1"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Openwave SDK 6.22",
+    "evidence": "Archive 2001",
+    "story": "An alternative toolkit for the mobile browser era.",
+    "level": "Model",
+    "plan": "Compare back navigation in two local decks with different history policies.",
+    "links": [
+      "https://archive.org/details/openwave-sdk-622"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Nokia 3410 SDK",
+    "evidence": "Archive 2002",
+    "story": "An early handset emulator and setup package.",
+    "level": "Model",
+    "plan": "Try a three-item menu with only scroll and select actions.",
+    "links": [
+      "https://archive.org/details/nokia-3410-sdk-original-setup.exe"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Nokia Series 40 Concept SDK",
+    "evidence": "Archive 2002",
+    "story": "A concept release whose listing identifies a Java ME installation guide.",
+    "level": "Study",
+    "plan": "Determine the supported profile from the guide before selecting test MIDlets.",
+    "links": [
+      "https://archive.org/details/nokia-s40-concept-sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Nokia 3510i Content Authoring SDK",
+    "evidence": "Archive 2003",
+    "story": "The user guide survives separately from the installer.",
+    "level": "Port",
+    "plan": "Build a media checklist from documented constraints and test a boundary-size image.",
+    "links": [
+      "https://archive.org/details/3510i-ca-sdkguide"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Nokia 7210 Content Authoring SDK",
+    "evidence": "Archive 2003",
+    "story": "Its simulator handled browsing and incoming messages even though calling was inoperative.",
+    "level": "Model",
+    "plan": "Replay a synthetic incoming message during a browsing session.",
+    "links": [
+      "https://archive.org/details/7210-sdk-install"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Nokia 7600 MMS Concept SDK β0.2",
+    "evidence": "Archive 2003",
+    "story": "An experimental multimedia message toolkit.",
+    "level": "Port",
+    "plan": "Turn a local SMIL slide sequence into a table of text and image durations.",
+    "links": [
+      "https://archive.org/details/n7600_mms_concept_sdk_b0_2"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Symbian UIQ SDK Release 2",
+    "evidence": "Archive 2003",
+    "story": "A Symbian OS 7.0 user interface kit with an update.",
+    "level": "Model",
+    "plan": "Compare pen selection and keypad traversal on one contact list.",
+    "links": [
+      "https://archive.org/details/symbian-os-v-7.0-uiq-sdk-release-2"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Sony Ericsson P900 J2ME SDK",
+    "evidence": "Archive 2004",
+    "story": "The package lists JSR-82 Bluetooth stubs and a MIDP 2 guide.",
+    "level": "Model",
+    "plan": "Replay synthetic device discovery, including duplicate names and cancellation.",
+    "links": [
+      "https://archive.org/details/sony-ericsson-p900-j2me-sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "S60 2nd Edition FP2 SDK",
+    "evidence": "Archive 2004",
+    "story": "A CodeWarrior target for Symbian C++ applications.",
+    "level": "Study",
+    "plan": "Find an open example and isolate platform-specific project settings.",
+    "links": [
+      "https://archive.org/details/s60_sdk_v22_cw_26"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Nokia Series 90 MIDP SDK beta",
+    "evidence": "Archive 2004",
+    "story": "A standalone MIDlet emulator for Series 90.",
+    "level": "Model",
+    "plan": "Exercise pointer and keypad input against the same wide canvas.",
+    "links": [
+      "https://archive.org/details/nokia-s90-sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "S60 3rd Edition SDK",
+    "evidence": "Archive 2006",
+    "story": "A C++ toolkit targeting Symbian 9.1.",
+    "level": "Study",
+    "plan": "Compare project metadata across the second and third editions before porting.",
+    "links": [
+      "https://archive.org/details/S603rdSDKV1.0"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Sony Ericsson K700 Java ME SDK",
+    "evidence": "Archive 2006",
+    "story": "A device-specific Java workflow involving application descriptors.",
+    "level": "Port",
+    "plan": "Check a JAD file against the exact byte length of a local JAR.",
+    "links": [
+      "https://archive.org/details/se_javame_sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Qtopia Greenphone SDK",
+    "evidence": "Archive 2006",
+    "story": "Trolltech’s phone development environment.",
+    "level": "Model",
+    "plan": "Recreate a missed-call list with keyboard focus and simulated incoming calls.",
+    "links": [
+      "https://archive.org/details/qtopia-greenphone-sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Series 40 5th Edition SDK",
+    "evidence": "Archive 2007",
+    "story": "The archive describes a Nokia 6267 profile. Series 40 and S60 are distinct targets.",
+    "level": "Model",
+    "plan": "Compare how many rows of the same menu fit each display profile.",
+    "links": [
+      "https://archive.org/details/S405thSDKV1.0"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Sony Ericsson Java ME SDK 2.5.0.3",
+    "evidence": "Archive 2009",
+    "story": "A 2009 vendor release alongside Sun’s general-purpose tools.",
+    "level": "Study",
+    "plan": "Compare supported optional packages with the standard toolkit.",
+    "links": [
+      "https://archive.org/details/102089-semc_java_me_cldc_sdk_2_5_0_3.zip"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Sun Java ME SDK 3.0",
+    "evidence": "Archive 2009",
+    "story": "MIDP applications could save byte records under stable numeric IDs.",
+    "level": "Built",
+    "plan": "Add, delete and reopen records with a local SQLite implementation of part of RMS.",
+    "links": [
+      "https://archive.org/details/sun_java_me_sdk-3_0-win",
+      "https://docs.oracle.com/javame/config/cldc/ref-impl/midp2.0/jsr118/javax/microedition/rms/RecordStore.html"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Series 40 6th Edition SDK",
+    "evidence": "Archive 2010",
+    "story": "A late Series 40 kit dated 2010 in the archive.",
+    "level": "Study",
+    "plan": "Check optional package support before reusing a fifth-edition sample.",
+    "links": [
+      "https://archive.org/details/s-40-6th-edition-sdk"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Danger Hiptop SDK 5.0",
+    "evidence": "Archive 2009",
+    "story": "Build 270115 for the Sidekick era. T-Mobile ended the Danger data service in 2011.",
+    "level": "Model",
+    "plan": "Queue messages offline and reconcile two synthetic inboxes after reconnect.",
+    "links": [
+      "https://archive.org/details/danger-sdk-5.0-build-270115",
+      "https://www.t-mobile.com/news/press/statement-danger-service-for-t-mobile-sidekick"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Microsoft Pocket PC 2003 SDK",
+    "evidence": "Archive 2003",
+    "story": "A stylus-era Windows target. Microsoft lists extended support for Windows Mobile 2003 through 2014.",
+    "level": "Model",
+    "plan": "Show how a software keyboard changes the visible part of a form.",
+    "links": [
+      "https://archive.org/details/PocketPC2003SDK",
+      "https://learn.microsoft.com/en-us/lifecycle/products/windows-mobile-2003"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Android SDK 1.0 R1/R2",
+    "evidence": "Archive 2008",
+    "story": "Early snapshots of a platform that continued to evolve.",
+    "level": "Port",
+    "plan": "Compare manifest permissions in two local XML files without installing an APK.",
+    "links": [
+      "https://archive.org/details/android-sdk-windows-1.0_r1"
+    ]
+  },
+  {
+    "room": "Phones before the app store",
+    "name": "Simplewire Perl SMS SDK",
+    "evidence": "Archive 2001",
+    "story": "A Perl abstraction over XML text-message requests.",
+    "level": "Model",
+    "plan": "Render a synthetic outbox and inspect XML escaping. Send nothing.",
+    "links": [
+      "https://archive.org/details/tucows_221583_Simplewire_Perl_SMS_Software_Development_Kit"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Microsoft Agent SDK",
+    "evidence": "Archive 1999",
+    "story": "Desktop characters combined speech and animation. Microsoft marked Agent deprecated with Windows 7.",
+    "level": "Model",
+    "plan": "Queue speech and gestures for an original character and test cancellation.",
+    "links": [
+      "https://archive.org/details/microsoftagentsoftwaredevelopmentkit",
+      "https://learn.microsoft.com/en-us/windows/win32/lwef/microsoft-agent"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "SideWinder Force Feedback SDK 1.1",
+    "evidence": "Archive 1997",
+    "story": "A programmer’s reference for DirectInput-compatible physical effects.",
+    "level": "Port",
+    "plan": "Graph an effect envelope over time using synthetic values. No device output.",
+    "links": [
+      "https://archive.org/details/sidewinder-force-feedback-sdk-programmers-reference"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "CYBERIMPACT SDK 2.0B2",
+    "evidence": "Archive 1997",
+    "story": "A vendor-independent approach to force feedback.",
+    "level": "Study",
+    "plan": "Compare effect terminology with SideWinder before claiming interchangeability.",
+    "links": [
+      "https://archive.org/details/cisdk20b2_exe"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "CyberShades SDK",
+    "evidence": "Archive 1995",
+    "story": "Stereoscopic imagery for PC software.",
+    "level": "Model",
+    "plan": "Calculate the left and right screen coordinates of a point at several depths.",
+    "links": [
+      "https://archive.org/details/cybershades_sdk"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Cool Edit 96 plug-in SDK",
+    "evidence": "Archive 1996",
+    "story": "Separate file filters and audio transforms for 16- and 32-bit hosts.",
+    "level": "Port",
+    "plan": "Implement a gain transform over generated PCM and compare clipping at both limits.",
+    "links": [
+      "https://archive.org/details/CoolEditPluginSDK96"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Turtle Beach WaveFront SDK",
+    "evidence": "Archive 1996",
+    "story": "A synthesizer interface spanning several programming environments.",
+    "level": "Model",
+    "plan": "Build a patch browser with generated instrument names and bank changes.",
+    "links": [
+      "https://archive.org/details/wfsdk095"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Virtual Sampler SDK 1.3",
+    "evidence": "Archive 2000",
+    "story": "A MIDI-driven software wavetable engine for Windows.",
+    "level": "Model",
+    "plan": "Trigger an original waveform at two pitches and compare sample counts.",
+    "links": [
+      "https://archive.org/details/vssdk13_zip"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Real Visualization SDK v2",
+    "evidence": "Archive 2000",
+    "story": "A guide for RealPlayer and RealJukebox visual plug-ins.",
+    "level": "Model",
+    "plan": "Convert generated audio windows into eight level bars and test silence.",
+    "links": [
+      "https://archive.org/details/RealVisSDKv2_20251002",
+      "https://archive.org/details/RealVisSDKv2_20251003"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "RealText 3D Content Developer Kit",
+    "evidence": "Archive 1999",
+    "story": "An extension for animated text inside RealPlayer SMIL presentations.",
+    "level": "Port",
+    "plan": "Read timing cues into a plain transcript while leaving 3D effects out.",
+    "links": [
+      "https://archive.org/details/cdk_20240829"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "RealSystem G2 SDK",
+    "evidence": "Archive 2000",
+    "story": "An extensible streaming media environment.",
+    "level": "Study",
+    "plan": "Identify public callback documentation before modeling player buffering.",
+    "links": [
+      "https://archive.org/details/rsg2sdk_r4"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "RealSystem Producer 8.51 SDK",
+    "evidence": "Archive 2001",
+    "story": "An encoding interface combining media with timed events.",
+    "level": "Model",
+    "plan": "Interleave a synthetic clip and captions and print a timeline without encoding.",
+    "links": [
+      "https://archive.org/details/RealSystemProducer851SDK"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Klangfarben SDK",
+    "evidence": "Archive 2003",
+    "story": "A real-time multimedia authoring language and renderer.",
+    "level": "Study",
+    "plan": "Locate a grammar and a licensed example before writing a parser.",
+    "links": [
+      "https://archive.org/details/tucows_239947_Klangfarben_SDK"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Creative ISACT 1.6.3",
+    "evidence": "Archive 2006",
+    "story": "Interactive audio authoring middleware with a tutorial and SDK.",
+    "level": "Model",
+    "plan": "Switch between original ambient loops when a simulated room changes.",
+    "links": [
+      "https://archive.org/details/CreativeLabs-ISACT-163"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Microsoft Speech SDK 5.1",
+    "evidence": "Archive 2001",
+    "story": "A desktop speech development release.",
+    "level": "Model",
+    "plan": "Replay word-boundary events against a local transcript for highlighting.",
+    "links": [
+      "https://archive.org/details/speechsdk51msm"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Speech Application SDK 1.1",
+    "evidence": "Archive 2005",
+    "story": "A Speech Server 2004 R2 development package.",
+    "level": "Model",
+    "plan": "Walk a voice menu using typed responses and a timeout event.",
+    "links": [
+      "https://archive.org/details/X11-16862"
+    ]
+  },
+  {
+    "room": "Sound, motion and unusual input",
+    "name": "Tablet PC Edition SDK 1.7",
+    "evidence": "Archive 2006",
+    "story": "Pen input on Windows XP tablets.",
+    "level": "Model",
+    "plan": "Replay timestamped strokes and compare their bounds after resizing.",
+    "links": [
+      "https://archive.org/details/microsoft-windows-xp-tablet-pc-edition-sdk-1.7-english"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "Microsoft OS/2 SDK 1.00",
+    "evidence": "Archive 1987",
+    "story": "A May 1987 kit with a prerelease system according to the archive.",
+    "level": "Study",
+    "plan": "Trace one documented window message from dispatch to redraw.",
+    "links": [
+      "https://archive.org/details/ms-os2-sdk-1.00"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "Windows for Pen Computing SDK",
+    "evidence": "Archive 1991",
+    "story": "A 1991 beta for pen-driven Windows software.",
+    "level": "Model",
+    "plan": "Separate short taps from long strokes with a visible duration threshold.",
+    "links": [
+      "https://archive.org/details/windows-for-pen-computing-build-61"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "GEOS 2.0 SDK beta booklet",
+    "evidence": "Archive 1993",
+    "story": "A 1993 development booklet that predates the Communicator kits.",
+    "level": "Study",
+    "plan": "Compare supported host tools with the Nokia 9110 documentation.",
+    "links": [
+      "https://archive.org/details/geos-2.0-sdk-beta-version-booklet-c-1993-geoworks"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "QuickTime 2.0 Developer Kit",
+    "evidence": "Archive 1995",
+    "story": "A 1995 disc for an early generation of QuickTime.",
+    "level": "Port",
+    "plan": "List atom types and lengths in a tiny synthetic movie, including a truncated atom.",
+    "links": [
+      "https://archive.org/details/QuickTime20DeveloperKit"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "ATI 3D RAGE Pro SDK",
+    "evidence": "Archive 1997",
+    "story": "A hardware-specific kit with 3D CIF documentation.",
+    "level": "Study",
+    "plan": "Inventory the documented vertex formats and compare them with Glide.",
+    "links": [
+      "https://archive.org/details/3drageprow-95-sdk-4.1zip"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "3dfx Glide 3.00",
+    "evidence": "Archive 1998",
+    "story": "A Windows-era API for 3dfx graphics hardware.",
+    "level": "Model",
+    "plan": "Rasterize one colored triangle in software and compare edge rules.",
+    "links": [
+      "https://archive.org/details/3dfx-glide-sdk-300"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "Superscape VRT 5.71",
+    "evidence": "Archive 1998",
+    "story": "A manual for a virtual-reality authoring suite.",
+    "level": "Study",
+    "plan": "Determine which transform operations are documented before building a scene reader.",
+    "links": [
+      "https://archive.org/details/sdk571"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "DirectX 8.0 SDK",
+    "evidence": "Archive 2000",
+    "story": "A particular generation of Microsoft multimedia tooling.",
+    "level": "Model",
+    "plan": "Show the results of applying two texture stages to a single pixel.",
+    "links": [
+      "https://archive.org/details/direct-x-8"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "Amiga Anywhere SDK",
+    "evidence": "Archive 2001",
+    "story": "A Windows-hosted kit for the Amiga DE environment.",
+    "level": "Study",
+    "plan": "Separate portable application calls from host-specific assumptions.",
+    "links": [
+      "https://archive.org/details/amiga-party-pack"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "Macromedia Central 1.5",
+    "evidence": "Archive 2004",
+    "story": "A desktop application development extension for Flash MX 2004.",
+    "level": "Model",
+    "plan": "Run two simulated local panels with a common unread count.",
+    "links": [
+      "https://archive.org/details/Central1.5SDK"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "Netscape 8 Theming Fusion SDK",
+    "evidence": "Archive 2005",
+    "story": "A toolkit devoted to browser themes.",
+    "level": "Port",
+    "plan": "List image references in a local stylesheet and report missing files.",
+    "links": [
+      "https://archive.org/details/ns-theme-sdk"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "PlayFirst Playground SDK",
+    "evidence": "Archive 2008",
+    "story": "A game engine with a separately cataloged API overview.",
+    "level": "Study",
+    "plan": "Identify a documented scene transition to reproduce using original content.",
+    "links": [
+      "https://archive.org/details/PlayFirstPlaygroundSDK",
+      "https://archive.org/details/playground-sdk-2pdf"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "Adobe AIR SDK · 2008",
+    "evidence": "Archive 2008",
+    "story": "An early desktop runtime kit. This entry covers the historical release only.",
+    "level": "Port",
+    "plan": "Read an application descriptor and report the requested initial window dimensions.",
+    "links": [
+      "https://archive.org/details/adobe-air_202507"
+    ]
+  },
+  {
+    "room": "Desktop and graphics",
+    "name": "Kinect for Windows SDK collection",
+    "evidence": "Archive 2011",
+    "story": "A collection spanning beta releases through 2.0. The record date cannot date every version.",
+    "level": "Model",
+    "plan": "Replay a synthetic sequence of joint coordinates and flag dropped frames.",
+    "links": [
+      "https://archive.org/details/kinect-software-developer-kit"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "GitHub API v2",
+    "evidence": "Retired 2012",
+    "story": "Repository lookups once returned an owner string inside a repository envelope.",
+    "level": "Built",
+    "plan": "Project a subset of modern public metadata back into the older JSON shape.",
+    "links": [
+      "https://github.blog/news-insights/github-api-v2-end-of-life/",
+      "https://stackoverflow.com/questions/6657258/web-scraping-using-ruby",
+      "https://docs.github.com/en/rest/repos/repos#get-a-repository"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google Desktop SDK",
+    "evidence": "Retired 2011",
+    "story": "The shutdown covered gadgets, plug-ins and APIs.",
+    "level": "Model",
+    "plan": "Index a folder of synthetic notes and show a desktop-style search result.",
+    "links": [
+      "https://googleblog.blogspot.com/2011/09/fall-spring-clean.html"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google Maps API for Flash",
+    "evidence": "Deprecated 2011",
+    "story": "ActionScript applications once embedded Google Maps.",
+    "level": "Model",
+    "plan": "Replay zoom events as a numeric log without requesting tiles.",
+    "links": [
+      "https://googleblog.blogspot.com/2011/09/fall-spring-clean.html"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google Gears",
+    "evidence": "Withdrawn 2011",
+    "story": "A browser extension supplied offline capabilities to web apps.",
+    "level": "Model",
+    "plan": "Copy a local reading list into SQLite and replay edits after a simulated disconnect.",
+    "links": [
+      "https://googleblog.blogspot.com/2011/11/more-spring-cleaning-out-of-season.html"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google Wave",
+    "evidence": "Read-only 2012",
+    "story": "A hosted collaboration system with threaded edits.",
+    "level": "Model",
+    "plan": "Replay a conversation from an original event log. Omit federation.",
+    "links": [
+      "https://googleblog.blogspot.com/2011/11/more-spring-cleaning-out-of-season.html"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google Image Charts",
+    "evidence": "Deprecated 2012",
+    "story": "Chart requests encoded visual choices in a URL.",
+    "level": "Port",
+    "plan": "Read a subset of bar chart parameters and output an accessible table.",
+    "links": [
+      "https://developers.googleblog.com/changes-to-deprecation-policies-and-api-spring-cleaning/"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google Moderator API",
+    "evidence": "Deprecated 2012",
+    "story": "Questions and votes could be integrated with other applications.",
+    "level": "Model",
+    "plan": "Rank synthetic questions and show ties explicitly.",
+    "links": [
+      "https://developers.googleblog.com/changes-to-deprecation-policies-and-api-spring-cleaning/"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google Finance API",
+    "evidence": "Deprecated",
+    "story": "Portfolio integrations depended on a hosted API.",
+    "level": "Model",
+    "plan": "Import synthetic transactions and display holdings without fetching quotes.",
+    "links": [
+      "https://developers.googleblog.com/changes-to-deprecation-policies-and-api-spring-cleaning/"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "FeedBurner Administrative APIs",
+    "evidence": "Deprecated",
+    "story": "Feed administration was separate from serving feed content.",
+    "level": "Model",
+    "plan": "Compare two local feed configurations and list changes.",
+    "links": [
+      "https://developers.googleblog.com/changes-to-deprecation-policies-and-api-spring-cleaning/"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google Search API for Shopping",
+    "evidence": "Shutdown announced 2013",
+    "story": "Product lookup depended on a remote product index.",
+    "level": "Model",
+    "plan": "Query a fixed inventory with explicit price bounds.",
+    "links": [
+      "https://blog.google/company-news/inside-google/company-announcements/a-second-spring-of-cleaning/"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Google+ legacy APIs",
+    "evidence": "Retired 2019",
+    "story": "Google closed the legacy platform APIs in March 2019.",
+    "level": "Model",
+    "plan": "Read a user-owned export and count posts by month.",
+    "links": [
+      "https://developers.google.com/+/api-shutdown"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Mozilla Add-on SDK",
+    "evidence": "Deprecated",
+    "story": "Legacy extensions used modules that modern Firefox extensions cannot assume.",
+    "level": "Port",
+    "plan": "Inventory module imports in source files before a WebExtensions port.",
+    "links": [
+      "https://github.com/mozilla/addon-sdk",
+      "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/57"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Microsoft Silverlight",
+    "evidence": "Support ended 2021",
+    "story": "The browser plug-in runtime reached end of support.",
+    "level": "Port",
+    "plan": "Inspect a small XAML layout and report its text hierarchy. Never execute bindings.",
+    "links": [
+      "https://learn.microsoft.com/en-us/lifecycle/announcements/silverlight-end-of-support"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Apple iSync Plug-in Maker",
+    "evidence": "Archived guide",
+    "story": "Device plug-ins described how phones synchronized with a Mac.",
+    "level": "Model",
+    "plan": "Compare synthetic address-book fields on the two sides of a sync.",
+    "links": [
+      "https://developer.apple.com/library/archive/documentation/Syncing/Conceptual/TramontanePluginBuilderUserGuide/"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Apple Dashcode",
+    "evidence": "Archived guide",
+    "story": "Dashcode helped developers create Dashboard widgets.",
+    "level": "Port",
+    "plan": "Extract a widget title and size from its property list without loading scripts.",
+    "links": [
+      "https://developer.apple.com/library/archive/documentation/AppleApplications/Conceptual/Dashcode_UserGuide/Contents/Resources/en.lproj/MakingaWidgetwithDashcode/MakingaWidgetwithDashcode.html"
+    ]
+  },
+  {
+    "room": "Lost services and browser tools",
+    "name": "Quartz Composer",
+    "evidence": "Retired guide",
+    "story": "Mac applications could host visual compositions.",
+    "level": "Model",
+    "plan": "Evaluate a time input and interpolate a color without loading plug-ins.",
+    "links": [
+      "https://developer.apple.com/library/archive/documentation/GraphicsImaging/Conceptual/QuartzComposer/qc_intro/qc_intro.html"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "Twitter Kit for Android",
+    "evidence": "Archived 2019",
+    "story": "A native integration for Android applications.",
+    "level": "Study",
+    "plan": "Render an original offline post with missing media.",
+    "links": [
+      "https://github.com/twitter-archive/twitter-kit-android"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "Twitter Kit for iOS",
+    "evidence": "Archived 2019",
+    "story": "A parallel integration for Apple devices.",
+    "level": "Study",
+    "plan": "Test truncation and accessibility labels using local text.",
+    "links": [
+      "https://github.com/twitter-archive/twitter-kit-ios"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "Bot Framework SDK v3",
+    "evidence": "Support ended 2019",
+    "story": "The maintainers distinguish client retirement from bot availability.",
+    "level": "Study",
+    "plan": "Replay a saved dialog transcript through a local state machine.",
+    "links": [
+      "https://github.com/microsoft/BotBuilder-V3"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "React Native FBSDK",
+    "evidence": "Archived 2021",
+    "story": "A bridge between JavaScript and mobile SDKs.",
+    "level": "Study",
+    "plan": "Inventory native bridge calls before choosing replacements.",
+    "links": [
+      "https://github.com/facebookarchive/react-native-fbsdk"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "Azure Storage for Python · legacy",
+    "evidence": "Retired 2024",
+    "story": "The legacy package family reached retirement.",
+    "level": "Study",
+    "plan": "Group imports by blob, queue and file operations.",
+    "links": [
+      "https://github.com/Azure/azure-storage-python"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "AWS SDK for JavaScript v2",
+    "evidence": "Support ended 2025",
+    "story": "The successor uses modular service clients.",
+    "level": "Study",
+    "plan": "Count service constructors in a project before moving to v3.",
+    "links": [
+      "https://github.com/aws/aws-sdk-js"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "AWS SDK for Go v1",
+    "evidence": "Support ended",
+    "story": "The vendor points to Go v2.",
+    "level": "Study",
+    "plan": "Identify session setup calls and review configuration assumptions.",
+    "links": [
+      "https://github.com/aws/aws-sdk-go"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "AWS SDK for Java 1.x",
+    "evidence": "Support ended 2025",
+    "story": "The vendor points to Java 2.x.",
+    "level": "Study",
+    "plan": "Classify legacy imports by service and flag custom request handlers.",
+    "links": [
+      "https://github.com/aws/aws-sdk-java"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "PayPal PHP SDK",
+    "evidence": "Deprecated",
+    "story": "The maintainer recommends the Server SDK.",
+    "level": "Study",
+    "plan": "Compare serialized synthetic order fields without initiating payment.",
+    "links": [
+      "https://github.com/paypal/PayPal-PHP-SDK"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "Google Generative AI Python",
+    "evidence": "Deprecated",
+    "story": "The replacement is the unified GenAI SDK.",
+    "level": "Study",
+    "plan": "Compare local request shapes for a text-only prompt.",
+    "links": [
+      "https://github.com/google-gemini/deprecated-generative-ai-python"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "Google Generative AI JS",
+    "evidence": "Deprecated",
+    "story": "The JavaScript client also moved to the unified SDK.",
+    "level": "Study",
+    "plan": "Replay synthetic streaming chunks and check final text assembly.",
+    "links": [
+      "https://github.com/google-gemini/deprecated-generative-ai-js"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "Segment Analytics iOS",
+    "evidence": "End announced 2026",
+    "story": "The maintainer points to Analytics-Swift.",
+    "level": "Study",
+    "plan": "Compare synthetic event property types before migration.",
+    "links": [
+      "https://github.com/segmentio/analytics-ios"
+    ]
+  },
+  {
+    "room": "Later SDK retirements",
+    "name": "Segment Analytics Android",
+    "evidence": "End announced 2026",
+    "story": "The maintainer points to Analytics-Kotlin.",
+    "level": "Study",
+    "plan": "Compare two offline batches for timestamp and ordering changes.",
+    "links": [
+      "https://github.com/segmentio/analytics-android"
+    ]
+  }
+]

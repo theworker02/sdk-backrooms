@@ -1,0 +1,10 @@
+{
+  "name": "synthetic-demo",
+  "owner": {"login": "example"},
+  "description": "Synthetic repository for offline conversion",
+  "language": null,
+  "private": false,
+  "fork": false,
+  "html_url": "https://github.com/example/synthetic-demo",
+  "forks_count": 7
+}
